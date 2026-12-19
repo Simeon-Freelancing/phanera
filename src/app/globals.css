@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply m-0 bg-sand font-sans text-ink antialiased;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply m-0 font-serif font-normal leading-tight;
+  }
+
+  a {
+    @apply text-teal;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  img,
+  svg {
+    display: block;
+  }
+
+  ::selection {
+    @apply bg-teal text-white;
+  }
+}
+
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-site px-7;
+  }
+
+  .section-space {
+    @apply py-24;
+  }
+
+  .eyebrow {
+    @apply mb-3.5 text-[13px] font-bold uppercase tracking-[.14em] text-teal;
+  }
+
+  .section-title {
+    @apply max-w-3xl text-[clamp(30px,4vw,44px)];
+  }
+
+  .section-lead {
+    @apply mt-4 max-w-3xl text-[19px] text-muted;
+  }
+
+  .section-rule {
+    @apply my-[22px] h-1 w-14 border-0 bg-ochre;
+  }
+
+  .button {
+    @apply inline-flex cursor-pointer items-center justify-center rounded-sm border-2 border-transparent px-[26px] py-3.5 text-[15px] font-bold no-underline transition-colors;
+  }
+
+  .button-ochre {
+    @apply bg-ochre text-white hover:bg-[#c47320];
+  }
+
+  .button-teal {
+    @apply bg-teal text-white hover:bg-[#155a54];
+  }
+
+  .button-outline {
+    @apply border-teal bg-transparent text-teal hover:bg-teal hover:text-white;
+  }
+
+  .button-ghost {
+    @apply border-current bg-transparent text-sand hover:bg-sand hover:text-ink;
+  }
+
+  .content-card {
+    @apply rounded bg-white;
+  }
+
+  .form-label {
+    @apply mb-1.5 block text-[13px] font-bold;
+  }
+
+  .form-control {
+    @apply mb-4 w-full rounded-sm border border-[#CDBFA9] bg-white px-3 py-3 text-[15px] text-ink focus:border-teal focus:outline focus:outline-2 focus:outline-teal;
+  }
+}
+
+@media (max-width: 560px) {
+  .section-space {
+    @apply py-[72px];
+  }
+}
