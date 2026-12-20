@@ -56,7 +56,7 @@ export function PitchForm() {
 
   return (
     <form
-      className="rounded bg-white p-6 sm:p-9"
+      className="surface-card p-6 sm:p-9"
       onSubmit={submitPitch}
     >
       <fieldset className="border-0 p-0">

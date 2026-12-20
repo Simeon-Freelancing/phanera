@@ -21,7 +21,8 @@ export default function PitchPage() {
         <div className="mt-12 grid items-start gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(250px,.7fr)]">
           <PitchForm />
 
-          <aside className="rounded bg-ink p-7 text-sand sm:p-8">
+          <aside className="textured rounded-2xl bg-ink p-7 text-sand shadow-lift sm:p-8">
+            <div className="glow -right-20 -top-20 h-60 w-60 bg-teal/50" />
             <h2 className="font-serif text-2xl">What we look for</h2>
             <p className="mt-3 text-[15px] text-sand/85">
               We invest in early-stage consumer health companies across

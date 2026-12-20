@@ -72,11 +72,11 @@
   }
 
   .button {
-    @apply inline-flex cursor-pointer items-center justify-center rounded-sm border-2 border-transparent px-[26px] py-3.5 text-[15px] font-bold no-underline transition-colors;
+    @apply inline-flex cursor-pointer items-center justify-center rounded-full border-2 border-transparent px-[26px] py-3.5 text-[15px] font-bold no-underline transition-[color,background-color,box-shadow,transform] duration-200 hover:-translate-y-px;
   }
 
   .button-ochre {
-    @apply bg-ochre text-white hover:bg-[#c47320];
+    @apply bg-ochre text-white shadow-[0_8px_20px_-10px_rgba(217,130,43,.7)] hover:bg-[#c47320];
   }
 
   .button-teal {
@@ -92,7 +92,32 @@
   }
 
   .content-card {
-    @apply rounded bg-white;
+    @apply rounded-2xl bg-white;
+  }
+
+  /* Soft, raised white card used across the site. */
+  .surface-card {
+    @apply rounded-2xl bg-white shadow-soft;
+  }
+
+  /* Add to a card (or a link wrapping one) to lift it on hover. */
+  .lift {
+    @apply transition-[box-shadow,transform] duration-300 ease-out hover:-translate-y-1 hover:shadow-lift;
+  }
+
+  /* Soft colour glows and a faint grain for large dark or teal areas. */
+  .textured {
+    @apply relative isolate overflow-hidden;
+  }
+
+  .textured::before {
+    content: "";
+    @apply pointer-events-none absolute inset-0 -z-10 opacity-[.07] mix-blend-overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .glow {
+    @apply pointer-events-none absolute -z-10 rounded-full blur-3xl;
   }
 
   .form-label {
@@ -104,16 +129,39 @@
   }
 
   .contact-control {
-    @apply mb-10 w-full rounded-none border border-[#CDBFA9] bg-white px-4 py-3.5 text-[15px] text-ink placeholder:text-ink/70 focus:border-teal focus:outline focus:outline-2 focus:outline-teal;
+    @apply mb-10 w-full rounded-xl border border-[#CDBFA9] bg-white px-4 py-3.5 text-[15px] text-ink placeholder:text-ink/70 focus:border-teal focus:outline focus:outline-2 focus:outline-teal;
   }
 
   .form-control {
-    @apply mb-4 w-full rounded-sm border border-[#CDBFA9] bg-white px-3 py-3 text-[15px] text-ink focus:border-teal focus:outline focus:outline-2 focus:outline-teal;
+    @apply mb-4 w-full rounded-lg border border-[#CDBFA9] bg-white px-3 py-3 text-[15px] text-ink focus:border-teal focus:outline focus:outline-2 focus:outline-teal;
   }
 }
 
 @media (max-width: 560px) {
   .section-space {
     @apply py-[72px];
+  }
+}
+
+/* Gentle fade-and-rise as elements scroll into view. Uses scroll-driven
+   animations where the browser supports them; elsewhere content simply shows. */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+  }
+  to {
+    opacity: 1;
+    translate: none;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
   }
 }

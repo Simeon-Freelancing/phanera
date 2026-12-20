@@ -23,7 +23,7 @@ export function PersonCard({
   href,
 }: PersonCardProps) {
   const card = (
-    <article className="overflow-hidden rounded bg-white">
+    <article className="surface-card overflow-hidden">
       <div
         className={`relative flex aspect-square items-center justify-center bg-sand-dark font-serif text-[44px] text-teal ${
           person.featured ? "bg-ink text-sand" : ""
@@ -61,7 +61,7 @@ export function PersonCard({
 
   return (
     <Link
-      className="group block rounded no-underline transition-shadow hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal focus-visible:outline-offset-2"
+      className="lift group block rounded-2xl no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal focus-visible:outline-offset-2"
       href={href}
     >
       {card}

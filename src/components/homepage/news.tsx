@@ -25,7 +25,7 @@ export function News() {
         <div className="mt-12 grid gap-[22px] md:grid-cols-3">
           {posts.map((post) => (
             <article
-              className="rounded border-t-4 border-teal bg-white p-7"
+              className="surface-card lift reveal border-t-4 border-teal p-7"
               key={post.title}
             >
               <h3 className="mb-2.5 mt-2.5 text-[21px]">{post.title}</h3>

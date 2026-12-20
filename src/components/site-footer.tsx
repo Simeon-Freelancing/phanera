@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { BrandMark } from "@/components/brand-mark";
+import { SectionCurve } from "@/components/section-curve";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-[#0A2226] py-14 text-sm text-sand/75">
+    <footer className="relative bg-[#0A2226] py-14 text-sm text-sand/75">
+      <SectionCurve className="text-[#0A2226]" position="top" />
       <div className="site-container">
         <div className="grid gap-10 border-b border-sand/15 pb-9 md:grid-cols-[1.2fr_1fr_1fr]">
           <div>

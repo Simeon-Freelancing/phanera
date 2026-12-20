@@ -1,8 +1,10 @@
+import { SectionCurve } from "@/components/section-curve";
 import { investmentThemes, thesisStats } from "@/lib/content";
 
 export function Thesis() {
   return (
-    <section className="section-space bg-white" id="thesis">
+    <section className="section-space relative bg-white" id="thesis">
+      <SectionCurve className="text-white" position="top" variant="arc" />
       <div className="site-container">
         <p className="eyebrow">Our thesis</p>
         <h2 className="section-title">
@@ -16,7 +18,7 @@ export function Thesis() {
         </p>
         <div className="my-12 grid gap-8 md:my-14 md:grid-cols-3">
           {thesisStats.map((stat) => (
-            <div className="border-t-4 border-ochre pt-[18px]" key={stat.figure}>
+            <div className="reveal border-t-4 border-ochre pt-[18px]" key={stat.figure}>
               <strong className="block font-serif text-[46px] font-normal leading-none text-ink">
                 {stat.figure}
               </strong>
@@ -32,7 +34,7 @@ export function Thesis() {
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {investmentThemes.map((theme, index) => (
             <article
-              className="rounded border-b-4 border-teal bg-sand p-6"
+              className="lift reveal rounded-2xl border-b-4 border-teal bg-sand p-6"
               key={theme.title}
             >
               <span className="font-serif text-[15px] text-ochre">
@@ -50,6 +52,7 @@ export function Thesis() {
           choices; it does not limit them.
         </p>
       </div>
+      <SectionCurve className="text-sand" />
     </section>
   );
 }

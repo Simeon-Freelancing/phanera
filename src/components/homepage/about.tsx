@@ -30,9 +30,9 @@ export function About() {
             businesses in this market, and we invest like it.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-0.5 border-2 border-sand-dark bg-sand-dark sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {facts.map(([title, detail]) => (
-            <div className="bg-white p-6" key={title}>
+            <div className="surface-card lift reveal p-6" key={title}>
               <strong className="mb-1 block font-serif text-[26px] font-normal text-teal">
                 {title}
               </strong>

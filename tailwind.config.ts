@@ -21,6 +21,10 @@ const config: Config = {
         sans: ["Arial", "Helvetica Neue", "Helvetica", "sans-serif"],
         serif: ["Georgia", "Times New Roman", "serif"],
       },
+      boxShadow: {
+        soft: "0 1px 2px rgba(15,46,51,.04), 0 8px 24px -12px rgba(15,46,51,.14)",
+        lift: "0 2px 4px rgba(15,46,51,.05), 0 18px 40px -16px rgba(15,46,51,.24)",
+      },
       maxWidth: {
         site: "1160px",
       },

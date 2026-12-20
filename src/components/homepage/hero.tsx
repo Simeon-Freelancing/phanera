@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { BrandMark } from "@/components/brand-mark";
+import { SectionCurve } from "@/components/section-curve";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-ink py-[110px] text-sand md:pb-[120px] md:pt-[110px]">
+    <section className="textured bg-ink pb-[140px] pt-[110px] text-sand md:pb-[170px]">
+      <div className="glow -left-40 -top-40 h-[480px] w-[480px] bg-teal/40" />
+      <div className="glow -right-24 top-1/3 h-[420px] w-[420px] bg-ochre/20" />
       <div className="site-container grid items-center gap-10 md:grid-cols-[1.25fr_.75fr]">
         <div>
           <p className="eyebrow mb-[18px] text-teal-light">
@@ -30,8 +33,12 @@ export function Hero() {
             Consumer health only · Africa first · Operators first
           </p>
         </div>
-        <BrandMark className="mx-auto w-full max-w-[360px] opacity-95" light />
+        <div className="relative mx-auto w-full max-w-[360px]">
+          <div className="glow inset-8 bg-teal-light/25" />
+          <BrandMark className="w-full opacity-95" light />
+        </div>
       </div>
+      <SectionCurve className="text-sand" />
     </section>
   );
 }

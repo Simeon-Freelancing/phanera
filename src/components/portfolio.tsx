@@ -13,7 +13,7 @@ export function Portfolio() {
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {portfolioCompanies.map((company, index) => (
             <article
-              className="flex min-h-[220px] flex-col gap-3.5 rounded border border-sand-dark bg-white p-7"
+              className="surface-card lift reveal flex min-h-[220px] flex-col gap-3.5 p-7"
               key={`${company.theme}-${index}`}
             >
               {company.logo ? (

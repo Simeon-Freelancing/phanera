@@ -46,7 +46,9 @@ const journey = [
 
 export default function Founders() {
   return (
-    <section className="section-space bg-teal text-sand" id="founders">
+    <section className="section-space textured bg-teal text-sand" id="founders">
+      <div className="glow -right-40 -top-32 h-[520px] w-[520px] bg-teal-light/40" />
+      <div className="glow -bottom-40 -left-32 h-[460px] w-[460px] bg-ink/40" />
       <div className="site-container">
         <p className="eyebrow text-[#F2C08A]">For founders</p>
         <h2 className="section-title">
@@ -59,7 +61,7 @@ export default function Founders() {
         <div className="mt-12 grid gap-[22px] md:grid-cols-2">
           {supportAreas.map((area) => (
             <article
-              className="border-l-4 border-ochre bg-ink/35 p-8"
+              className="reveal rounded-2xl border-l-4 border-ochre bg-ink/35 p-8 shadow-[0_18px_40px_-24px_rgba(0,0,0,.5)] backdrop-blur-sm"
               key={area.title}
             >
               <h3 className="mb-2.5 text-2xl">{area.title}</h3>

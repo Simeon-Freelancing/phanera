@@ -28,7 +28,7 @@ export function ProfileDetail({
 
         <article className="mt-8 grid max-w-5xl gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-14">
           <div
-            className={`relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded bg-sand-dark font-serif text-6xl text-teal ${
+            className={`relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-3xl bg-sand-dark font-serif shadow-lift text-6xl text-teal ${
               profile.featured ? "bg-ink text-sand" : ""
             }`}
           >
