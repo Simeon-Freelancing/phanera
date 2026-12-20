@@ -25,6 +25,17 @@
     @apply m-0 font-serif font-normal leading-tight;
   }
 
+  /* Fraunces, kept restrained: a little softness, no "wonky" letterforms. */
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif,
+  .contact-question {
+    font-variation-settings: "SOFT" 50, "WONK" 0;
+    letter-spacing: -0.01em;
+  }
+
   a {
     @apply text-teal;
   }

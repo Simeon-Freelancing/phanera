@@ -18,8 +18,8 @@ const config: Config = {
         muted: "#5A6B6D",
       },
       fontFamily: {
-        sans: ["Arial", "Helvetica Neue", "Helvetica", "sans-serif"],
-        serif: ["Georgia", "Times New Roman", "serif"],
+        sans: ["var(--font-inter)", "Arial", "Helvetica Neue", "Helvetica", "sans-serif"],
+        serif: ["var(--font-fraunces)", "Georgia", "Times New Roman", "serif"],
       },
       boxShadow: {
         soft: "0 1px 2px rgba(15,46,51,.04), 0 8px 24px -12px rgba(15,46,51,.14)",
