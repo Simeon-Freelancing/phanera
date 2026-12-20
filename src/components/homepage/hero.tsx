@@ -19,7 +19,7 @@ export function Hero() {
             acquisition.
           </p>
           <div className="mt-[38px] flex flex-wrap gap-3.5">
-            <Link className="button button-ochre" href="/#contact">
+            <Link className="button button-ochre" href="/pitch">
               Pitch your company
             </Link>
             <Link className="button button-ghost" href="/#investors">

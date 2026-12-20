@@ -28,14 +28,11 @@ export function News() {
               className="rounded border-t-4 border-teal bg-white p-7"
               key={post.title}
             >
-              <time className="text-[13px] font-bold text-ochre">
-                Coming soon
-              </time>
               <h3 className="mb-2.5 mt-2.5 text-[21px]">{post.title}</h3>
               <p className="mb-3.5 mt-0 text-[15px] text-muted">
                 {post.description}
               </p>
-              <span className="text-sm font-bold text-teal">Coming soon →</span>
+              <span className="text-sm font-bold text-teal">Read article →</span>
             </article>
           ))}
         </div>

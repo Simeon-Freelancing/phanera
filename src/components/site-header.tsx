@@ -7,11 +7,11 @@ import { BrandMark } from "@/components/brand-mark";
 const links = [
   { href: "/#about", label: "About" },
   // { href: "/#thesis", label: "Thesis" },
-  { href: "/#founders", label: "For founders" },
+  { href: "/founders", label: "For founders" },
   { href: "/team", label: "Team" },
   { href: "/advisory", label: "Advisory board" },
-  { href: "/#portfolio", label: "Portfolio" },
-  { href: "/#contact", label: "Contact" }
+  { href: "/portfolio", label: "Portfolio" },
+  { href: "/contact", label: "Contact" }
 ];
 
 export function SiteHeader() {
@@ -54,7 +54,7 @@ export function SiteHeader() {
           ))}
           <Link
             className="button button-ochre shrink-0 whitespace-nowrap px-[18px] py-2 text-sm"
-            href="/#contact"
+            href="/pitch"
             onClick={() => setMenuOpen(false)}
           >
             Pitch us

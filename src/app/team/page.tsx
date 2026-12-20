@@ -44,7 +44,7 @@ export default function TeamPage() {
           <h2 className="mb-6 font-serif text-2xl" id="analysts-title">
             Analysts
           </h2>
-          <div className="grid max-w-3xl gap-[22px] sm:grid-cols-2">
+          <div className="grid gap-[22px] sm:grid-cols-2 lg:grid-cols-4">
             {analysts.map((person) => (
               <PersonCard
                 href={`/team/${person.slug}`}

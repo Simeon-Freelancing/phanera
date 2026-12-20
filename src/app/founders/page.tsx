@@ -44,7 +44,7 @@ const journey = [
   },
 ];
 
-export function Founders() {
+export default function Founders() {
   return (
     <section className="section-space bg-teal text-sand" id="founders">
       <div className="site-container">
@@ -82,7 +82,7 @@ export function Founders() {
           <div>
             <h3 className="text-[28px]">What we look for</h3>
             <hr className="section-rule" />
-            <Link className="button button-ochre" href="/#contact">
+            <Link className="button button-ochre" href="/pitch">
               Send us your pitch
             </Link>
           </div>

@@ -74,6 +74,7 @@ export const teamMembers: TeamProfile[] = [
     role: "Legal counsel",
     biography: ["Canada."],
     initials: "GS",
+    image: "/assets/profiles/gray_and_silicon.jpeg"
   },
 ];
 
@@ -162,12 +163,49 @@ export const advisors: TeamProfile[] = [
 export const portfolioCompanies: {
   name: string;
   theme: string;
+  description: string;
   logo?: string;
 }[] = [
-  { name: "Company name", theme: "Access and distribution" },
-  { name: "Company name", theme: "Affordability" },
-  { name: "Company name", theme: "Prevention and everyday health" },
-  { name: "Company name", theme: "Care delivery" },
-  { name: "Company name", theme: "Access and distribution" },
-  { name: "Company name", theme: "Prevention and everyday health" },
+  {
+    name: "Doktahealth",
+    theme: "Care delivery",
+    description:
+      "Doktahealth is a telehealth platform that connects patients with needed care, simplifying every step from care navigation to fulfilment.",
+    logo: "/assets/companies/dokta.png",
+  },
+  {
+    name: "Kara",
+    theme: "Prevention and everyday health",
+    description:
+      "Discover and book all your personal wellness essentials effortlessly inside Kara, a unified marketplace built for everyday healthcare.",
+    logo: "/assets/companies/kara.png"
+  },
+  {
+    name: "Helpa",
+    theme: "Affordability",
+    description:
+      "Raising money for medical expenses is simpler with Helpa, a dedicated crowdfunding platform supporting patients facing urgent bills.",
+    logo: "/assets/companies/helpa.png"
+  },
+  {
+    name: "Mira",
+    theme: "Access and distribution",
+    description:
+      "Young women can quickly find and restock their everyday care essentials without hassle using Mira’s streamlined ordering platform.",
+    logo: "/assets/companies/mira.png"
+  },
+  {
+    name: "Fitly",
+    theme: "Prevention and everyday health",
+    description:
+      "Achieve sustainable weight goals while boosting digestion, metabolism, and gut flora through Fitly’s tailored solutions for everyone.",
+    logo: "/assets/companies/fitly.png"
+  },
+  {
+    name: "NuMind",
+    theme: "Prevention and everyday health",
+    description:
+      "Through holistic mental wellness strategies, NuMind empowers individuals to sleep deeper, reduce daily stress, and unlock peak performance.",
+    logo: "/assets/companies/numind.png",
+  },
 ];

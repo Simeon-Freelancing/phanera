@@ -24,10 +24,10 @@ export function SiteFooter() {
             <ul className="m-0 list-none space-y-2 p-0">
               <li><Link className="text-sand/80 hover:text-ochre" href="/#about">About</Link></li>
               <li><Link className="text-sand/80 hover:text-ochre" href="/#thesis">Thesis</Link></li>
-              <li><Link className="text-sand/80 hover:text-ochre" href="/#founders">For founders</Link></li>
+              <li><Link className="text-sand/80 hover:text-ochre" href="/founders">For founders</Link></li>
               <li><Link className="text-sand/80 hover:text-ochre" href="/team">Team</Link></li>
               <li><Link className="text-sand/80 hover:text-ochre" href="/advisory">Advisory board</Link></li>
-              <li><Link className="text-sand/80 hover:text-ochre" href="/#portfolio">Portfolio</Link></li>
+              <li><Link className="text-sand/80 hover:text-ochre" href="/portfolio">Portfolio</Link></li>
             </ul>
           </div>
           <div>
@@ -35,7 +35,8 @@ export function SiteFooter() {
             <ul className="m-0 list-none space-y-2 p-0">
               <li><a className="text-sand/80 hover:text-ochre" href="mailto:enquiries@phanera.com">enquiries@phanera.com</a></li>
               <li><a className="text-sand/80 hover:text-ochre" href="mailto:investors@phanera.com">investors@phanera.com</a></li>
-              <li><Link className="text-sand/80 hover:text-ochre" href="/#contact">Pitch your company</Link></li>
+              <li><Link className="text-sand/80 hover:text-ochre" href="/contact">Contact form</Link></li>
+              <li><Link className="text-sand/80 hover:text-ochre" href="/pitch">Pitch your company</Link></li>
             </ul>
           </div>
         </div>

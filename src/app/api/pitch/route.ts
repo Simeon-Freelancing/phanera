@@ -1,54 +1,138 @@
 import { Resend } from "resend";
 
 type PitchPayload = {
-  name?: unknown;
+  founderName?: unknown;
+  founderRole?: unknown;
   email?: unknown;
   company?: unknown;
   website?: unknown;
-  theme?: unknown;
-  country?: unknown;
+  markets?: unknown;
+  sector?: unknown;
   stage?: unknown;
-  description?: unknown;
+  overview?: unknown;
+  tractionModel?: unknown;
+  fundraise?: unknown;
+  deckLink?: unknown;
 };
 
-function isNonEmptyString(value: unknown): value is string {
-  return typeof value === "string" && value.trim().length > 0;
+function stringValue(value: unknown): string {
+  return typeof value === "string" ? value.trim() : "";
 }
 
 export async function POST(request: Request) {
-  let payload: PitchPayload;
+  let payload: unknown;
 
   try {
-    payload = (await request.json()) as PitchPayload;
+    payload = await request.json();
   } catch {
-    return Response.json({ error: "Please submit valid form details." }, { status: 400 });
+    return Response.json(
+      { error: "Please submit valid form details." },
+      { status: 400 },
+    );
   }
 
+  if (typeof payload !== "object" || payload === null || Array.isArray(payload)) {
+    return Response.json(
+      { error: "Please submit valid form details." },
+      { status: 400 },
+    );
+  }
+
+  const rawPayload = payload as PitchPayload;
+  const submission = {
+    founderName: stringValue(rawPayload.founderName),
+    founderRole: stringValue(rawPayload.founderRole),
+    email: stringValue(rawPayload.email),
+    company: stringValue(rawPayload.company),
+    website: stringValue(rawPayload.website),
+    markets: stringValue(rawPayload.markets),
+    sector: stringValue(rawPayload.sector),
+    stage: stringValue(rawPayload.stage),
+    overview: stringValue(rawPayload.overview),
+    tractionModel: stringValue(rawPayload.tractionModel),
+    fundraise: stringValue(rawPayload.fundraise),
+    deckLink: stringValue(rawPayload.deckLink),
+  };
+
   if (
-    !isNonEmptyString(payload.name) ||
-    !isNonEmptyString(payload.email) ||
-    !isNonEmptyString(payload.company) ||
-    !isNonEmptyString(payload.description)
+    ![
+      submission.founderName,
+      submission.founderRole,
+      submission.email,
+      submission.company,
+      submission.markets,
+      submission.sector,
+      submission.stage,
+      submission.overview,
+      submission.tractionModel,
+      submission.fundraise,
+      submission.deckLink,
+    ].every(Boolean)
   ) {
     return Response.json(
-      { error: "Name, email, company and description are required." },
+      { error: "Please complete all required pitch form fields." },
       { status: 400 },
     );
   }
 
   if (
-    payload.name.trim().length > 160 ||
-    payload.company.trim().length > 160 ||
-    payload.description.trim().length > 10_000
+    submission.founderName.length > 160 ||
+    submission.founderRole.length > 120 ||
+    submission.email.length > 320 ||
+    submission.company.length > 160 ||
+    submission.website.length > 2048 ||
+    submission.markets.length > 1000 ||
+    submission.sector.length > 120 ||
+    submission.stage.length > 120 ||
+    submission.overview.length > 5000 ||
+    submission.tractionModel.length > 5000 ||
+    submission.fundraise.length > 3000 ||
+    submission.deckLink.length > 2048
   ) {
     return Response.json(
-      { error: "Please keep names under 160 characters and descriptions under 10,000 characters." },
+      {
+        error:
+          "One or more fields are longer than allowed. Please shorten your answers and try again.",
+      },
       { status: 400 },
     );
   }
 
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email.trim())) {
-    return Response.json({ error: "Please enter a valid email address." }, { status: 400 });
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(submission.email)) {
+    return Response.json(
+      { error: "Please enter a valid email address." },
+      { status: 400 },
+    );
+  }
+
+  for (const [label, value, required] of [
+    ["company website", submission.website, false],
+    ["pitch deck link", submission.deckLink, true],
+  ] as const) {
+    if (!value && !required) {
+      continue;
+    }
+
+    let url: URL;
+    try {
+      url = new URL(value);
+    } catch {
+      return Response.json(
+        {
+          error: `Please enter a valid ${label} starting with https:// or http://.`,
+        },
+        { status: 400 },
+      );
+    }
+
+    if (url.protocol !== "https:" && url.protocol !== "http:") {
+      return Response.json(
+        {
+          error: `Please enter a valid ${label} starting with https:// or http://.`,
+        },
+        { status: 400 },
+      );
+    }
   }
 
   const apiKey = process.env.RESEND_API_KEY;
@@ -69,19 +153,28 @@ export async function POST(request: Request) {
     result = await resend.emails.send({
       from,
       to: recipient,
-      replyTo: payload.email.trim(),
-      subject: `Pitch: ${payload.company.trim()}`,
+      replyTo: submission.email,
+      subject: `Pitch: ${submission.company}`,
       text: [
-        `Name: ${payload.name.trim()}`,
-        `Email: ${payload.email.trim()}`,
-        `Company: ${payload.company.trim()}`,
-        `Website: ${isNonEmptyString(payload.website) ? payload.website.trim() : "-"}`,
-        `Theme: ${isNonEmptyString(payload.theme) ? payload.theme.trim() : "-"}`,
-        `Country: ${isNonEmptyString(payload.country) ? payload.country.trim() : "-"}`,
-        `Stage: ${isNonEmptyString(payload.stage) ? payload.stage.trim() : "-"}`,
+        `Founder name: ${submission.founderName}`,
+        `Founder role: ${submission.founderRole}`,
+        `Email: ${submission.email}`,
+        `Company: ${submission.company}`,
+        `Website: ${submission.website || "-"}`,
+        `Headquarters and operating markets: ${submission.markets}`,
+        `Industry / subsector: ${submission.sector}`,
+        `Stage: ${submission.stage}`,
         "",
-        "What they are building and why now:",
-        payload.description.trim(),
+        "What they are building and the problem it solves:",
+        submission.overview,
+        "",
+        "Traction and business model:",
+        submission.tractionModel,
+        "",
+        "Fundraise and use of funds:",
+        submission.fundraise,
+        "",
+        `Pitch deck: ${submission.deckLink}`,
       ].join("\n"),
     });
   } catch (error) {
