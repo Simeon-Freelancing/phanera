@@ -41,6 +41,8 @@ export type TeamProfile = {
   role: string;
   biography: string[];
   initials: string;
+  /** Post-nominal letters, shown after the name on the profile page only. */
+  credentials?: string;
   image?: string;
   featured?: boolean;
 };
@@ -54,10 +56,13 @@ export const teamMembers: TeamProfile[] = [
     initials: "FA",
   },
   {
-    slug: "austin-elumeze",
-    name: "Austin Elumeze",
-    role: "Investment partner",
-    biography: [],
+    slug: "austine-elumeze",
+    name: "Austine Elumeze",
+    role: "Investment Partner",
+    biography: [
+      "Austine Elumeze is a finance and strategy executive with more than 20 years' experience across investment banking, corporate finance, management consulting and energy. He is Group Chief Operating Officer of CET Energy, an integrated power, oil and gas group, and Lead Consultant at Gwetine Limited. He was previously a Partner at Nextzon Business Services, a Nigerian management consulting firm, where he headed the Financial Services and Payment business unit from 2009 to 2014. Earlier, he held investment and corporate banking roles at Standard Trust Bank, now part of UBA, before leaving in 2005 to run his family's real estate and construction company.",
+      "At Nextzon, Austine advised banks, insurers, the Central Bank of Nigeria and the National Insurance Commission. He also supports new founders as a facilitator on the Fate Foundation's Aspiring Entrepreneur Programme, where he teaches start-up financing, budgeting and bookkeeping, and he serves on the advisory board of Franchise Business Development Services Nigeria. His expertise covers financial analysis, capital raising, corporate finance, investment strategy and business advisory. He holds a First Class degree in Engineering from the University of Ibadan and a Master's in Financial Services Management from the University of Salford, UK.",
+    ],
     initials: "AE",
     image: "/assets/profiles/austine_elumeze.jpeg",
   },
@@ -81,8 +86,11 @@ export const teamMembers: TeamProfile[] = [
 export const generalPartner: TeamProfile = {
   slug: "rolu-adebola",
   name: "Rolu Adebola",
-  role: "General Partner · Strategy and operations",
-  biography: [],
+  role: "General Partner",
+  biography: [
+    "Rolu Adebola is an operator and three-time founder with more than 15 years' leadership experience building and running businesses in Nigeria and West Africa. Rolu is the founder and CEO of Zanantis Inc., a health and wellness technology fund investing in Consumer Health businesses in Nigeria. Earlier ventures include Diversiboard, a Techstars-backed US company, as co-founder and Nigeria Country Manager, and Branch360, as co-founder and West Africa Regional Director. Before that came eight years at CFS West Africa, first as Chief Operating Officer and then as Country Manager and Chief Executive. Rolu's career began in consulting at Deloitte Nigeria, followed by project management at Ericsson Nigeria.",
+    "At Branch360, Rolu built the partnership base that supported the company's growth to a successful exit. At CFS West Africa, Rolu held full profit and loss responsibility for five years, recruited the executive team and built the company's risk and compliance framework from scratch. That experience now supports Phanera's founders in market entry, operations, partnerships, governance and investor relations. Rolu completed the General Management Program at Harvard Business School and holds a Master of International Business from The Fletcher School at Tufts University and a First Class degree in Classics from the University of Ibadan. Rolu is a certified Project Management Professional (PMP) and Certified Customer Experience Professional (CCXP), and a Techstars alumnus.",
+  ],
   initials: "RA",
   featured: true,
   image: "/assets/profiles/rolu.jpeg",
@@ -92,16 +100,23 @@ export const analysts: TeamProfile[] = [
   {
     slug: "timilehin-olaiwola",
     name: "Timilehin Olaiwola",
-    role: "Investment analyst",
-    biography: [],
+    credentials: "MBA, PMP",
+    role: "Senior Analyst",
+    biography: [
+      "Timilehin Olaiwola is a strategy consultant and investment professional with experience across venture capital, consulting and commodities. Timilehin is a Manager at Strategy&, PwC's strategy consulting business, and was previously a Senior Strategy and Customer Solutions Consultant at KPMG. Earlier roles were in product and market development at AFEX Commodities Exchange, and at Investment One Financial Services, where Timilehin progressed from customer care and telemarketing analyst to Venture Capital Associate and spent more than two years in that role.",
+      "While at Lagos Business School, Timilehin was part of Team Albatross, which represented the school in the 2019–2020 Global Network Investment Competition and stood second of 24 teams at the January 2020 mid-point. Timilehin's skills include business valuation, portfolio management, strategic planning, market research, financial inclusion and access to finance, along with an interest in advising small and medium-sized businesses. Timilehin holds an MBA from Lagos Business School, Pan-Atlantic University, and a bachelor's degree from Redeemer's University, and is a certified Project Management Professional (PMP).",
+    ],
     initials: "TO",
     image: "/assets/profiles/timi.jpeg"
   },
   {
     slug: "tersoom-louis-adanyi",
     name: "Tersoom Louis Adanyi",
-    role: "Investment analyst",
-    biography: [],
+    role: "Senior Analyst",
+    biography: [
+      "Tersoom Louis Adanyi is a finance and accounting professional with eight years' experience across advisory, consumer finance, securities and technology startups. He works in Accounting Advisory at KPMG Nigeria and is Head of Finance and Accounting at Earlybean, a Techstars-backed startup he has been with since 2021. He was previously a Financial Analyst at Page Financials. Earlier, he held accounting roles at two securities firms, Interstate Securities Limited and FBC Trust and Securities.",
+      "At Earlybean, Tersoom has led finance and accounting from inside an early-stage, accelerator-backed company, which gives him first-hand knowledge of the financial controls and reporting young companies need. His skills include financial analysis, financial reporting, accounting advisory and startup finance. He holds a bachelor's degree in Accounting from the University of Mkar.",
+    ],
     initials: "TA",
     image: "/assets/profiles/louis.jpeg"
   },
@@ -117,16 +132,23 @@ export const advisors: TeamProfile[] = [
   {
     slug: "vidya-more",
     name: "Vidya More",
-    role: "Advisory board member",
-    biography: [],
+    role: "Advisor, AI and Technology",
+    biography: [
+      "Vidya More is a technology executive with more than 20 years' experience in software engineering, data and artificial intelligence. She is Director of Cloud, Data and AI at Capgemini. Before that, she was Head of Engineering, Data and AI at Xero, the global accounting software company, where she led teams in the US and UK responsible for its global and EMEA tax products. She began her career at Citibank and went on to hold software engineering, solution architecture and engineering leadership roles at firms including PwC, EY, KPMG and Bank of America Merrill Lynch. Her career has taken her from Mumbai to Ireland, London and the United States.",
+      "In healthcare, Vidya led the development and launch of an AI-powered platform for the cell and gene therapy supply chain, built to help the right treatment reach cancer patients at the right time. She was named among the Women Leaders in Tech to Watch in 2024 and gave a keynote on responsible AI at the IARIA Congress 2026 in Nice. Her expertise covers AI and data strategy, cloud engineering, technology transformation, product innovation and building engineering teams. She holds a degree in Electronics Engineering from Mumbai University, which she attended on a full scholarship, and completed a management programme at Harvard Business School.",
+    ],
     initials: "VM",
     image: "/assets/profiles/vidya.jpeg",
   },
   {
     slug: "dayo-obisan",
     name: "Dayo Obisan",
-    role: "Advisory board member",
-    biography: [],
+    credentials: "PhD",
+    role: "Advisor, Financial Regulation and Compliance",
+    biography: [
+      "Dayo Obisan is a capital markets and regulatory executive with about 20 years' experience in Nigeria's investment industry. He is a former Executive Commissioner (Operations) of the Securities and Exchange Commission, Nigeria, and joined the board of Canary Point Holdings in 2025. Before his appointment to the Commission in 2020, he was Managing Director of Greenwich Asset Management and President of the Fund Managers Association of Nigeria. Earlier, he was head of investments and lead portfolio manager at Chapel Hill Denham Management, and Head of Wealth and Portfolio Management at Afrinvest West Africa.",
+      "At the Commission, Dayo was a public voice for clear rules on fintech and digital assets, during the period when it issued its rules for digital assets. He also chaired the Regulation and Ethics sub-committee of the Fund Managers Association of Nigeria. His expertise covers securities regulation, compliance, fund management, portfolio management and valuation. He holds a PhD in Management from the Swiss School of Business Research and an MSc in Business and Financial Economics from the University of Greenwich, as well as a BSc in Economics. He is a Fellow of the Institute of Investment Advisers and Portfolio Managers and a member of the Chartered Institute of Stockbrokers and the Chartered Institute of Bankers.",
+    ],
     initials: "DO",
     image: "/assets/profiles/obisan.jpeg",
   },

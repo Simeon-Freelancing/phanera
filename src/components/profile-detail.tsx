@@ -26,9 +26,9 @@ export function ProfileDetail({
           {backLabel}
         </Link>
 
-        <article className="mt-8 grid max-w-5xl gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-14">
+        <article className="mt-8 grid max-w-5xl items-start gap-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-14">
           <div
-            className={`relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-3xl bg-sand-dark font-serif shadow-lift text-6xl text-teal ${
+            className={`relative flex aspect-[4/5] items-center lg:sticky lg:top-28 justify-center overflow-hidden rounded-3xl bg-sand-dark font-serif shadow-lift text-6xl text-teal ${
               profile.featured ? "bg-ink text-sand" : ""
             }`}
           >
@@ -46,9 +46,14 @@ export function ProfileDetail({
             )}
           </div>
 
-          <div className="self-center">
+          <div className={profile.biography.length ? "" : "self-center"}>
             <p className="eyebrow">{eyebrow}</p>
-            <h1 className="section-title">{profile.name}</h1>
+            <h1 className="section-title">
+              {profile.name}
+              {profile.credentials && (
+                <span className="text-muted">, {profile.credentials}</span>
+              )}
+            </h1>
             <p className="mt-3 text-base font-bold tracking-wide text-ochre">
               {profile.role}
             </p>
@@ -58,9 +63,12 @@ export function ProfileDetail({
                 Biography
               </h2>
               {profile.biography.length ? (
-                <div className="mt-4 space-y-4 text-muted">
-                  {profile.biography.map((paragraph) => (
-                    <p className="m-0" key={paragraph}>
+                <div className="mt-4 max-w-[62ch] space-y-5 leading-[1.75]">
+                  {profile.biography.map((paragraph, index) => (
+                    <p
+                      className={`m-0 ${index === 0 ? "text-[18.5px] text-ink" : "text-muted"}`}
+                      key={paragraph}
+                    >
                       {paragraph}
                     </p>
                   ))}
