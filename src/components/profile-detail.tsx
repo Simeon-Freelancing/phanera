@@ -64,11 +64,8 @@ export function ProfileDetail({
               </h2>
               {profile.biography.length ? (
                 <div className="mt-4 max-w-[62ch] space-y-5 leading-[1.75]">
-                  {profile.biography.map((paragraph, index) => (
-                    <p
-                      className={`m-0 ${index === 0 ? "text-[18.5px] text-ink" : "text-muted"}`}
-                      key={paragraph}
-                    >
+                  {profile.biography.map((paragraph) => (
+                    <p className="m-0" key={paragraph}>
                       {paragraph}
                     </p>
                   ))}

@@ -51,7 +51,7 @@ export const teamMembers: TeamProfile[] = [
   {
     slug: "fund-administrator",
     name: "Name to come",
-    role: "Fund administrator",
+    role: "Fund Administrator",
     biography: [],
     initials: "FA",
   },
@@ -69,14 +69,14 @@ export const teamMembers: TeamProfile[] = [
   {
     slug: "clinical-partner",
     name: "Name to come",
-    role: "Clinical partner",
+    role: "Clinical Partner",
     biography: [],
     initials: "CP",
   },
   {
     slug: "gray-and-silicon",
     name: "Gray and Silicon",
-    role: "Legal counsel",
+    role: "Legal Counsel",
     biography: ["Canada."],
     initials: "GS",
     image: "/assets/profiles/gray_and_silicon.jpeg"
@@ -155,28 +155,28 @@ export const advisors: TeamProfile[] = [
   {
     slug: "advisor-3",
     name: "Advisor name to come",
-    role: "Advisory board member",
+    role: "Advisory Board Member",
     biography: [],
     initials: "AB",
   },
   {
     slug: "advisor-4",
     name: "Advisor name to come",
-    role: "Advisory board member",
+    role: "Advisory Board Member",
     biography: [],
     initials: "AB",
   },
   {
     slug: "advisor-5",
     name: "Advisor name to come",
-    role: "Advisory board member",
+    role: "Advisory Board Member",
     biography: [],
     initials: "AB",
   },
   {
     slug: "advisor-6",
     name: "Advisor name to come",
-    role: "Advisory board member",
+    role: "Advisory Board Member",
     biography: [],
     initials: "AB",
   },
