@@ -18,6 +18,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://phaneracapital.com"),
   title: "Phanera Capital | Operator-led venture capital for African consumer health",
   description:
     "Phanera Capital is an operator-led, early-stage venture capital firm investing only in consumer health in Africa.",

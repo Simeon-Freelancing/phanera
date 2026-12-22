@@ -75,9 +75,12 @@ export const teamMembers: TeamProfile[] = [
   },
   {
     slug: "gray-and-silicon",
-    name: "Gray and Silicon",
-    role: "Legal Counsel",
-    biography: ["Canada."],
+    name: "Gray & Silicon Legal Advisors",
+    role: "Legal Counsel · Lagos and Toronto",
+    biography: [
+      "Gray & Silicon Legal Advisors is a cross-border law firm connecting Africa and North America. It advises startups, technology companies, creative businesses and investors from its offices in Nigeria and Canada, with a network of trusted partners in more than 20 African jurisdictions. In October 2025, the firm merged with Lexfin Partners, a finance, corporate and commercial law practice founded in 2013, and opened its first North American office. The combined firm supports African companies seeking North American partners and financing, and North American businesses expanding into Africa.",
+      "The firm's expertise covers corporate and commercial law, finance and investment, private equity, mergers and acquisitions, intellectual property, data protection and privacy, and AI governance. Its Managing Partner, Ngozi Aderibigbe, is ranked by Chambers Global 2026 for Intellectual Property and TMT (technology, media and telecoms) in Nigeria, and is named a Trade Mark Star in Managing IP's 2026 IP Stars. As Legal Counsel to Phanera Capital, Gray & Silicon brings experience in investment, company and technology law across the markets where our founders build and raise capital.",
+    ],
     initials: "GS",
     image: "/assets/profiles/gray_and_silicon.jpeg"
   },
@@ -142,7 +145,7 @@ export const advisors: TeamProfile[] = [
   },
   {
     slug: "dayo-obisan",
-    name: "Dayo Obisan (PHD)",
+    name: "Dayo Obisan (PhD)",
     credentials: "PhD",
     role: "Advisor, Financial Regulation and Compliance",
     biography: [
@@ -153,11 +156,15 @@ export const advisors: TeamProfile[] = [
     image: "/assets/profiles/obisan.jpeg",
   },
   {
-    slug: "advisor-3",
-    name: "Advisor name to come",
-    role: "Advisory Board Member",
-    biography: [],
-    initials: "AB",
+    slug: "laura-thomas",
+    name: "Laura Thomas",
+    role: "Advisor, Operations and Market Expansion",
+    biography: [
+      "Laura Thomas is an operations and project leadership executive with more than 30 years' experience across financial services, wellness, technology, telecommunications and mining. She is Vice President of the Enterprise Project Management Office at America First Credit Union in the United States, where she leads the organisation's portfolio of strategic projects. Before that, she delivered industrial technology projects at Rio Tinto, was Vice President of Project Management at Jive Communications, and held a vice president role covering information security projects at the Royal Bank of Scotland. She also has a strong background in wellness, having led expansion into Europe and Mexico for LifeVantage and into Europe for FreeLife, worked on product marketing and regulation in Latin America for Tahitian Noni, and set up the first project management office at Modere.",
+      "At America First, Laura built the project management office from the ground up and delivered a core system upgrade that cut transaction processing time by 30%. At the Royal Bank of Scotland, she directed a large international project that saved the bank up to $50 million. Her expertise covers operations, international market entry, digital transformation, governance, risk and regulatory compliance. She studied Global Business at Saïd Business School, University of Oxford, and holds an MA in Diplomatic Studies from the University of Westminster and a BA in International Relations from Brigham Young University. She is a certified Project Management Professional (PMP), holds an Agile Scrum certification, and speaks Spanish and German.",
+    ],
+    initials: "LT",
+    image: "/assets/profiles/laura.jpeg",
   },
   {
     slug: "advisor-4",
