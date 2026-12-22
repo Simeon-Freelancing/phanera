@@ -1,39 +1,27 @@
-const posts = [
-  {
-    title: "Introducing Phanera Capital",
-    description:
-      "Why we are building an operator-led firm focused only on African consumer health.",
-  },
-  {
-    title: "Who pays for health care in Africa",
-    description:
-      "What out-of-pocket spending means for founders building consumer health products.",
-  },
-  {
-    title: "A founder's guide to NAFDAC",
-    description:
-      "Practical notes on regulation and compliance for early-stage health companies.",
-  },
-];
+import Link from "next/link";
+import { ArticleCard } from "@/components/article-card";
+import { articles, getArticleBody, readingMinutes } from "@/lib/news";
 
 export function News() {
   return (
     <section className="section-space" id="news">
       <div className="site-container">
-        <p className="eyebrow">News and insights</p>
-        <h2 className="section-title">From the Phanera desk.</h2>
-        <div className="mt-12 grid gap-[22px] md:grid-cols-3">
-          {posts.map((post) => (
-            <article
-              className="surface-card lift reveal border-t-4 border-teal p-7"
-              key={post.title}
-            >
-              <h3 className="mb-2.5 mt-2.5 text-[21px]">{post.title}</h3>
-              <p className="mb-3.5 mt-0 text-[15px] text-muted">
-                {post.description}
-              </p>
-              <span className="text-sm font-bold text-teal">Read article →</span>
-            </article>
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p className="eyebrow">News and insights</p>
+            <h2 className="section-title">From the Phanera desk.</h2>
+          </div>
+          <Link className="button button-outline" href="/news">
+            All articles
+          </Link>
+        </div>
+        <div className="mt-12 grid gap-[22px] md:grid-cols-2 lg:grid-cols-3">
+          {articles.slice(0, 3).map((article) => (
+            <ArticleCard
+              article={article}
+              key={article.slug}
+              minutes={readingMinutes(getArticleBody(article.slug))}
+            />
           ))}
         </div>
       </div>

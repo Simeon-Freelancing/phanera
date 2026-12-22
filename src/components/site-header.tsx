@@ -11,6 +11,7 @@ const links = [
   { href: "/team", label: "Team" },
   { href: "/advisory", label: "Advisory board" },
   { href: "/portfolio", label: "Portfolio" },
+  { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" }
 ];
 

@@ -30,6 +30,7 @@ export function SiteFooter() {
               <li><Link className="text-sand/80 hover:text-ochre" href="/team">Team</Link></li>
               <li><Link className="text-sand/80 hover:text-ochre" href="/advisory">Advisory board</Link></li>
               <li><Link className="text-sand/80 hover:text-ochre" href="/portfolio">Portfolio</Link></li>
+              <li><Link className="text-sand/80 hover:text-ochre" href="/news">News and insights</Link></li>
             </ul>
           </div>
           <div>
