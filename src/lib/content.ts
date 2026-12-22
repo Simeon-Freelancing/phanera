@@ -142,7 +142,7 @@ export const advisors: TeamProfile[] = [
   },
   {
     slug: "dayo-obisan",
-    name: "Dayo Obisan",
+    name: "Dayo Obisan (PHD)",
     credentials: "PhD",
     role: "Advisor, Financial Regulation and Compliance",
     biography: [
@@ -161,20 +161,6 @@ export const advisors: TeamProfile[] = [
   },
   {
     slug: "advisor-4",
-    name: "Advisor name to come",
-    role: "Advisory Board Member",
-    biography: [],
-    initials: "AB",
-  },
-  {
-    slug: "advisor-5",
-    name: "Advisor name to come",
-    role: "Advisory Board Member",
-    biography: [],
-    initials: "AB",
-  },
-  {
-    slug: "advisor-6",
     name: "Advisor name to come",
     role: "Advisory Board Member",
     biography: [],

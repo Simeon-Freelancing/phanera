@@ -15,16 +15,13 @@ export default function AdvisoryPage() {
           Meet our advisory board. Further member profiles will be added as
           they are announced.
         </p>
-        <div className="mt-12 grid gap-[22px] sm:grid-cols-2 lg:grid-cols-4">
+        {/* Flex-wrap + justify-center keeps any incomplete last row centred,
+            whatever the number of advisors. Widths mirror a 1/2/4-column grid
+            with a 22px gap. */}
+        <div className="mt-12 flex flex-wrap justify-center gap-[22px]">
           {advisors.map((person, index) => (
             <div
-              className={
-                index === advisors.length - 2
-                  ? "lg:col-start-2"
-                  : index === advisors.length - 1
-                    ? "lg:col-start-3"
-                    : undefined
-              }
+              className="w-full sm:w-[calc((100%-22px)/2)] lg:w-[calc((100%-66px)/4)]"
               key={`${person.role}-${index}`}
             >
               <PersonCard
