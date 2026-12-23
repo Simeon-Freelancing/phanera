@@ -17,8 +17,7 @@ export function SiteFooter() {
               Phanera Capital
             </Link>
             <p className="m-0 max-w-xs">
-              Operator-led venture capital for African consumer health. Lagos,
-              Nigeria.
+              Operator-led venture capital for African consumer health.
             </p>
           </div>
           <div>
@@ -51,14 +50,6 @@ export function SiteFooter() {
             managed or advised by Phanera Capital, in any jurisdiction. Any such
             offer will be made only to qualified investors through formal
             offering documents, and only where permitted by law.
-          </p>
-          <p>
-            Nothing on this website is investment, legal, tax or accounting
-            advice. Past performance is not a guide to future results, and
-            investing in early-stage companies carries a high risk, including
-            the possible loss of all capital invested. Market data is drawn
-            from third-party sources believed to be reliable but has not been
-            independently verified.
           </p>
           <p>© {new Date().getFullYear()} Phanera Capital. All rights reserved.</p>
         </div>

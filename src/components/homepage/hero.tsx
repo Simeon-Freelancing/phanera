@@ -25,7 +25,7 @@ export function Hero() {
             <Link className="button button-ochre" href="/pitch">
               Pitch your company
             </Link>
-            <Link className="button button-ghost" href="/#investors">
+            <Link className="button button-ghost" href="/contact">
               Invest with us
             </Link>
           </div>

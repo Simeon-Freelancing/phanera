@@ -12,8 +12,7 @@ export default function AdvisoryPage() {
         <p className="eyebrow">Advisory board</p>
         <h1 className="section-title">Experienced perspectives, shared purpose.</h1>
         <p className="section-lead">
-          Meet our advisory board. Further member profiles will be added as
-          they are announced.
+          Meet our advisory board.
         </p>
         {/* Flex-wrap + justify-center keeps any incomplete last row centred,
             whatever the number of advisors. Widths mirror a 1/2/4-column grid
