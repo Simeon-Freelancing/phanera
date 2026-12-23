@@ -137,12 +137,12 @@ export async function POST(request: Request) {
 
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.RESEND_FROM_EMAIL;
-  const recipient = process.env.PITCH_RECIPIENT_EMAIL || "enquiries@phanera.com";
+  const recipient = process.env.PITCH_RECIPIENT_EMAIL || "enquiries@phaneracapital.com";
 
   if (!apiKey || !from) {
     console.error("Pitch email is not configured: set RESEND_API_KEY and RESEND_FROM_EMAIL.");
     return Response.json(
-      { error: "The pitch form is not configured yet. Please email enquiries@phanera.com." },
+      { error: "The pitch form is not configured yet. Please email enquiries@phaneracapital.com." },
       { status: 503 },
     );
   }
@@ -180,7 +180,7 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error("Resend request failed while sending a pitch email:", error);
     return Response.json(
-      { error: "Your pitch could not be sent right now. Please try again or email enquiries@phanera.com." },
+      { error: "Your pitch could not be sent right now. Please try again or email enquiries@phaneracapital.com." },
       { status: 502 },
     );
   }
@@ -188,7 +188,7 @@ export async function POST(request: Request) {
   if (result.error) {
     console.error("Resend could not deliver a pitch email:", result.error);
     return Response.json(
-      { error: "Your pitch could not be sent right now. Please try again or email enquiries@phanera.com." },
+      { error: "Your pitch could not be sent right now. Please try again or email enquiries@phaneracapital.com." },
       { status: 502 },
     );
   }

@@ -39,9 +39,9 @@ export default function PitchPage() {
               Prefer email? Contact us at{" "}
               <a
                 className="font-bold text-[#F2C08A]"
-                href="mailto:enquiries@phanera.com"
+                href="mailto:enquiries@phaneracapital.com"
               >
-                enquiries@phanera.com
+                enquiries@phaneracapital.com
               </a>
               .
             </p>

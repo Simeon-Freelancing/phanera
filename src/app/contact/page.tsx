@@ -40,12 +40,12 @@ export default function ContactPage() {
               <p className="mt-3 text-[15px]">
                 You can also reach us at
                 <br />
-                <a href="mailto:enquiries@phanera.com">enquiries@phanera.com</a>
+                <a href="mailto:enquiries@phaneracapital.com">enquiries@phaneracapital.com</a>
               </p>
               <p className="mt-3 text-[15px]">
                 Investors can write to
                 <br />
-                <a href="mailto:investors@phanera.com">investors@phanera.com</a>
+                <a href="mailto:investors@phaneracapital.com">investors@phaneracapital.com</a>
               </p>
             </div>
             <div>

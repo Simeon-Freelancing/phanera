@@ -35,8 +35,8 @@ export function SiteFooter() {
           <div>
             <h2 className="mb-3 font-serif text-[17px] text-sand">Contact</h2>
             <ul className="m-0 list-none space-y-2 p-0">
-              <li><a className="text-sand/80 hover:text-ochre" href="mailto:enquiries@phanera.com">enquiries@phanera.com</a></li>
-              <li><a className="text-sand/80 hover:text-ochre" href="mailto:investors@phanera.com">investors@phanera.com</a></li>
+              <li><a className="text-sand/80 hover:text-ochre" href="mailto:enquiries@phaneracapital.com">enquiries@phaneracapital.com</a></li>
+              <li><a className="text-sand/80 hover:text-ochre" href="mailto:investors@phaneracapital.com">investors@phaneracapital.com</a></li>
               <li><Link className="text-sand/80 hover:text-ochre" href="/contact">Contact form</Link></li>
               <li><Link className="text-sand/80 hover:text-ochre" href="/pitch">Pitch your company</Link></li>
             </ul>

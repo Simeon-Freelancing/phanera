@@ -7,7 +7,7 @@ function stringValue(value: unknown): string {
 }
 
 const fallbackError =
-  "Your message could not be sent right now. Please try again or email enquiries@phanera.com.";
+  "Your message could not be sent right now. Please try again or email enquiries@phaneracapital.com.";
 
 export async function POST(request: Request) {
   let payload: unknown;
@@ -70,12 +70,12 @@ export async function POST(request: Request) {
 
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.RESEND_FROM_EMAIL;
-  const recipient = process.env.CONTACT_RECIPIENT_EMAIL || "enquiries@phanera.com";
+  const recipient = process.env.CONTACT_RECIPIENT_EMAIL || "enquiries@phaneracapital.com";
 
   if (!apiKey || !from) {
     console.error("Contact email is not configured: set RESEND_API_KEY and RESEND_FROM_EMAIL.");
     return Response.json(
-      { error: "The contact form is not configured yet. Please email enquiries@phanera.com." },
+      { error: "The contact form is not configured yet. Please email enquiries@phaneracapital.com." },
       { status: 503 },
     );
   }

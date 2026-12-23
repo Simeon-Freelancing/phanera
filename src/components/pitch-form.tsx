@@ -46,7 +46,7 @@ export function PitchForm() {
         message:
           error instanceof Error
             ? error.message
-            : "Your pitch could not be sent. Please email enquiries@phanera.com.",
+            : "Your pitch could not be sent. Please email enquiries@phaneracapital.com.",
         error: true,
       });
     } finally {

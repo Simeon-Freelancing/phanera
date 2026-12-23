@@ -51,7 +51,7 @@ export function ContactForm() {
         message:
           error instanceof Error
             ? error.message
-            : "Your message could not be sent. Please email enquiries@phanera.com.",
+            : "Your message could not be sent. Please email enquiries@phaneracapital.com.",
         error: true,
       });
     } finally {
