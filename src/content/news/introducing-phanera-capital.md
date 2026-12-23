@@ -1,4 +1,4 @@
-Phanera Capital is an early-stage venture capital firm that is focused on consumer health in Africa, starting with Nigeria. We back companies that already have a working product, and we work alongside their founders as they grow. That is a narrow focus, and we chose it on purpose. This article explains why, and what founders and investors can expect from us.
+Phanera Capital is an early-stage venture capital firm that is focused on consumer health in Africa, starting with Nigeria. We back companies that already have a working product, and we work alongside their founders as they grow. We intentionally chose this narrow focus and this article explains why. It will also lay out what founders and investors can expect from us.
 
 ## The gap I kept seeing
 
@@ -56,9 +56,9 @@ Finally, we look for founders who want an involved partner. If you would prefer 
 
 ## Come and build with us
 
-**If you are a founder** building in consumer health, with a working product and early users or revenue, send us your pitch at [enquiries@phanera.com](mailto:enquiries@phanera.com). Tell us what you are building, who it serves and what you have learned from your customers so far.
+**If you are a founder** building in consumer health, with a working product and early users or revenue, send us your pitch at [enquiries@phaneracapital.com](mailto:enquiries@phaneracapital.com). Tell us what you are building, who it serves and what you have learned from your customers so far.
 
-**If you are an investor**, family office or health company that wants to understand this market or explore working with us, write to us at [investors@phanera.com](mailto:investors@phanera.com). We would be glad to share how we see the opportunity.
+**If you are an investor**, family office or health company that wants to understand this market or explore working with us, write to us at [investors@phaneracapital.com](mailto:investors@phaneracapital.com). We would be glad to share how we see the opportunity.
 
 **If you are simply curious**, keep following our progress. We are just getting started!
 
