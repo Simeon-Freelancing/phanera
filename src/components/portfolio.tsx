@@ -5,11 +5,8 @@ export function Portfolio() {
   return (
     <main className="section-space">
       <div className="site-container">
-        <p className="eyebrow">Portfolio</p>
-        <h1 className="section-title">The companies we back.</h1>
-        <p className="section-lead">
-          Companies building accessible, everyday healthcare solutions.
-        </p>
+        <p className="eyebrow">Pipeline</p>
+        <h1 className="section-title">Some companies we have shortlisted.</h1>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {portfolioCompanies.map((company, index) => (
             <article
