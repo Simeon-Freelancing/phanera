@@ -101,18 +101,6 @@ export const generalPartner: TeamProfile = {
 
 export const analysts: TeamProfile[] = [
   {
-    slug: "timilehin-olaiwola",
-    name: "Timilehin Olaiwola",
-    credentials: "MBA, PMP",
-    role: "Senior Analyst",
-    biography: [
-      "Timilehin Olaiwola is a strategy consultant and investment professional with experience across venture capital, consulting and commodities. Timilehin is a Manager at Strategy&, PwC's strategy consulting business, and was previously a Senior Strategy and Customer Solutions Consultant at KPMG. Earlier roles were in product and market development at AFEX Commodities Exchange, and at Investment One Financial Services, where Timilehin progressed from customer care and telemarketing analyst to Venture Capital Associate and spent more than two years in that role.",
-      "While at Lagos Business School, Timilehin was part of Team Albatross, which represented the school in the 2019–2020 Global Network Investment Competition and stood second of 24 teams at the January 2020 mid-point. Timilehin's skills include business valuation, portfolio management, strategic planning, market research, financial inclusion and access to finance, along with an interest in advising small and medium-sized businesses. Timilehin holds an MBA from Lagos Business School, Pan-Atlantic University, and a bachelor's degree from Redeemer's University, and is a certified Project Management Professional (PMP).",
-    ],
-    initials: "TO",
-    image: "/assets/profiles/timi.jpeg"
-  },
-  {
     slug: "tersoom-louis-adanyi",
     name: "Tersoom Louis Adanyi",
     role: "Senior Analyst",
@@ -181,20 +169,6 @@ export const portfolioCompanies: {
   description: string;
   logo?: string;
 }[] = [
-  {
-    name: "Doktahealth",
-    theme: "Care delivery",
-    description:
-      "Doktahealth is a telehealth platform that connects patients with needed care, simplifying every step from care navigation to fulfilment.",
-    logo: "/assets/companies/dokta.png",
-  },
-  {
-    name: "Kara",
-    theme: "Prevention and everyday health",
-    description:
-      "Discover and book all your personal wellness essentials effortlessly inside Kara, a unified marketplace built for everyday healthcare.",
-    logo: "/assets/companies/kara.png"
-  },
   {
     name: "Helpa",
     theme: "Affordability",
