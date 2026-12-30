@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Portfolio } from "@/components/portfolio";
 
 export const metadata: Metadata = {
-  title: "Portfolio | Phanera Capital",
+  title: "Pipeline | Phanera Capital",
   description:
     "Some companies we have shortlisted.",
 };

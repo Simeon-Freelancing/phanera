@@ -106,7 +106,7 @@ export const analysts: TeamProfile[] = [
     role: "Senior Analyst",
     biography: [
       "Tersoom Louis Adanyi is a finance and accounting professional with eight years' experience across advisory, consumer finance, securities and technology startups. He works in Accounting Advisory at KPMG Nigeria and is Head of Finance and Accounting at Earlybean, a Techstars-backed startup he has been with since 2021. He was previously a Financial Analyst at Page Financials. Earlier, he held accounting roles at two securities firms, Interstate Securities Limited and FBC Trust and Securities.",
-      "At Earlybean, Tersoom has led finance and accounting from inside an early-stage, accelerator-backed company, which gives him first-hand knowledge of the financial controls and reporting young companies need. His skills include financial analysis, financial reporting, accounting advisory and startup finance. He holds a bachelor's degree in Accounting from the University of Mkar.",
+      "At Phanera, Tersoom supports financial analysis, the review of founders' financial models and accounts, financial due diligence and portfolio reporting. At Earlybean, Tersoom has led finance and accounting from inside an early-stage, accelerator-backed company, which gives him first-hand knowledge of the financial controls and reporting young companies need. His skills include financial analysis, financial reporting, accounting advisory and startup finance. He holds a bachelor's degree in Accounting from the University of Mkar.",
     ],
     initials: "TA",
     image: "/assets/profiles/louis.jpeg"
@@ -169,32 +169,46 @@ export const portfolioCompanies: {
   description: string;
   logo?: string;
 }[] = [
-  {
-    name: "Helpa",
-    theme: "Affordability",
-    description:
-      "Raising money for medical expenses is simpler with Helpa, a dedicated crowdfunding platform supporting patients facing urgent bills.",
-    logo: "/assets/companies/helpa.png"
-  },
-  {
-    name: "Mira",
-    theme: "Access and distribution",
-    description:
-      "Young women can quickly find and restock their everyday care essentials without hassle using Mira’s streamlined ordering platform.",
-    logo: "/assets/companies/mira.png"
-  },
-  {
-    name: "Fitly",
-    theme: "Prevention and everyday health",
-    description:
-      "Achieve sustainable weight goals while boosting digestion, metabolism, and gut flora through Fitly’s tailored solutions for everyone.",
-    logo: "/assets/companies/fitly.png"
-  },
-  {
-    name: "NuMind",
-    theme: "Prevention and everyday health",
-    description:
-      "Through holistic mental wellness strategies, NuMind empowers individuals to sleep deeper, reduce daily stress, and unlock peak performance.",
-    logo: "/assets/companies/numind.png",
-  },
-];
+    {
+      name: "Cerise Health",
+      theme: "Prevention and everyday health",
+      description:
+        "Middle-aged women will find precise answers and resources to manage menopausal and pre-menopausal issues with Cerise’s platform.",
+      logo: "/assets/companies/cerise.jpg",
+    },
+    {
+      name: "Helpa",
+      theme: "Affordability",
+      description:
+        "Raising money for medical expenses is simpler with Helpa, a dedicated crowdfunding platform supporting patients facing urgent bills.",
+      logo: "/assets/companies/helpa.png",
+    },
+    {
+      name: "Rapi Health",
+      theme: "Care delivery",
+      description:
+        "For Africans living abroad, Rapi Health lets them effortlessly coordinate reliable healthcare for their loved ones back home.",
+      logo: "/assets/companies/rapi.jpg",
+    },
+    {
+      name: "Chartreuse",
+      theme: "Access and distribution",
+      description:
+        "Young women can quickly find and restock their everyday care essentials without hassle using Chartreuse’s streamlined ordering platform.",
+      logo: "/assets/companies/chartreuse.png",
+    },
+    {
+      name: "Cassia Health",
+      theme: "Prevention and everyday health",
+      description:
+        "Achieve sustainable weight goals while boosting digestion, metabolism, and gut flora through Cassia’s tailored solutions for everyone.",
+      logo: "/assets/companies/cassia.jpg",
+    },
+    {
+      name: "Klariti",
+      theme: "Prevention and everyday health",
+      description:
+        "Through holistic mental wellness strategies, Klariti empowers individuals to sleep deeper, reduce daily stress, and unlock peak performance.",
+      logo: "/assets/companies/klariti.jpg",
+    },
+  ];

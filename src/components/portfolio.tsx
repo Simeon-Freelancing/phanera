@@ -14,12 +14,12 @@ export function Portfolio() {
               key={`${company.theme}-${index}`}
             >
               {company.logo ? (
-                <div className="relative h-36 w-36">
+                <div className="relative h-32 w-full">
                   <Image
                     alt={`${company.name} logo`}
                     className="object-contain"
                     fill
-                    sizes="100px"
+                    sizes="(min-width: 1024px) 340px, (min-width: 640px) 50vw, 100vw"
                     src={company.logo}
                   />
                 </div>
