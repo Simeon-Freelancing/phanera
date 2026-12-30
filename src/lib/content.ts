@@ -111,6 +111,18 @@ export const analysts: TeamProfile[] = [
     initials: "TA",
     image: "/assets/profiles/louis.jpeg"
   },
+  {
+    slug: "nosa-aigbe",
+    name: "Nosa Aigbe",
+    credentials: "MBA",
+    role: "Senior Analyst",
+    biography: [
+      "Nosa Aigbe is a business and market analyst whose experience spans accounting, customer success, entrepreneurship and consumer wellness. She began her career in finance as an Accounting Officer at the Grooming People for Better Livelihood Centre, where for three years she maintained the daily ledgers, balanced accounts and organised annual sales and executive meetings. She went on to run her own career and business coaching practice, then spent six years as Customer Success Lead at Top Content Agency in Canada, working with its creative team to keep clients satisfied. She has also founded a consumer wellness company in Nigeria, and gained early corporate experience at ExxonMobil in Lagos.",
+      "At Phanera, Nosa supports market analysis, customer assessment, marketing planning and the evaluation of go-to-market strategies. She combines an accountant's attention to detail with a founder's understanding of what African health consumers need and how to reach them. Her skills include customer insight, budgeting and cost control, project planning, accounting and team leadership, and she is also a keynote speaker. She holds an MBA from the Quantic School of Business and Technology, and a Bachelor of Engineering in Mechanical Engineering from the University of Benin.",
+    ],
+    initials: "NA",
+    image: "/assets/profiles/nosa.png",
+  },
 ];
 
 export const teamProfiles: TeamProfile[] = [
