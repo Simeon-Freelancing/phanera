@@ -10,7 +10,7 @@ const links = [
   { href: "/founders", label: "For founders" },
   { href: "/team", label: "Team" },
   { href: "/advisory", label: "Advisory board" },
-  { href: "/portfolio", label: "Portfolio" },
+  { href: "/portfolio", label: "Pipeline" },
   { href: "/news", label: "News" },
   { href: "/contact", label: "Contact" }
 ];
